@@ -1,0 +1,29 @@
+This is a little randomly-generated game that takes place in a 7x7 grid with a campsite (your starting location)
+in the middle and the items are randomly placed.
+
+The command "start" also accepts a random number generator seed for debugging purposes and playthrough instructions.
+If invoked with the seed 1 like "start 1", the game map will look like this:
+
++———————+
+|   SW  |
+|       |
+|     F |
+|   ⦻   |
+|       |
+|       |
+|       |
++———————+
+○ = campsite, x = player, S = sword, W = firewood, F = flint and steel
+
+If no seed is passed, the seed will be randomised and the items will be placed in random locations.
+
+The objective is to move around the grid using "go [direction]" and first go to the sword, pick it up, and then go to both
+the firewood and flint and steel and use the command "use sword" with the sword in your inventory to beat the enemy there.
+The sword will deal a random amount of damage each time it's used.
+You cannot pick up either item before the enemy has died (you might die and the game might end if you attempt to).
+The enemy may also deal 1 HP of damage to you when you use the sword. That's why it's a good idea to pick up the food from
+the campsite before you leave so that you can use it to restore your health (the food is consumed if you use it so you can
+only do it once). If you run out of health, you will die and the game will end.
+
+After you have both the firewood and the flint and steel in your inventory, go back to the campsite and drop them both there.
+Then you've beaten the game, congratulations!
